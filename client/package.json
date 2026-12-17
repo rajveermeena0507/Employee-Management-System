@@ -1,9 +1,9 @@
 {
-  "name": "namaste-react",
+  "name": "Employee-Management-System",
   "version": "1.0.0",
   "description": "",
   "scripts": {
-    "start": "parcel index.html",
+    "start": "parcel index.html --port 1234",
     "build": "parcel build index.html"
   },
   "keywords": [],
@@ -15,6 +15,9 @@
   },
   "devDependencies": {
     "@parcel/transformer-sass": "^2.16.4",
-    "parcel": "^2.12.0"
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "parcel": "^2.12.0",
+    "typescript": "^5.9.3"
   }
 }

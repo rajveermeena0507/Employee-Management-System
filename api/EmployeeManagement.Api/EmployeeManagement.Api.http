@@ -1,0 +1,40 @@
+@EmployeeManagement.Api_HostAddress = http://localhost:5234
+
+GET {{EmployeeManagement.Api_HostAddress}}/api/employees
+Accept: application/json
+
+###
+
+GET {{EmployeeManagement.Api_HostAddress}}/api/employees/1001
+Accept: application/json
+
+###
+
+POST {{EmployeeManagement.Api_HostAddress}}/api/employees
+Content-Type: application/json
+
+{
+  "name": "Alex Morgan",
+  "department": "Product",
+  "salary": 105000,
+  "isActive": true
+}
+
+###
+
+PUT {{EmployeeManagement.Api_HostAddress}}/api/employees/1001
+Content-Type: application/json
+
+{
+  "name": "Maya Patel",
+  "department": "Engineering",
+  "salary": 132000,
+  "isActive": true
+}
+
+###
+
+DELETE {{EmployeeManagement.Api_HostAddress}}/api/employees/1006
+Accept: application/json
+
+###
